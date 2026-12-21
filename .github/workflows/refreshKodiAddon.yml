@@ -73,7 +73,8 @@ jobs:
           # remove resource folder and add new          
           rm -r ${TGT_PATH}/resources/*
           #cp -r ${SRC_PATH}/resources/*.{jpg,png} ${TGT_PATH}/resources
-          find "${SRC_PATH}/resources" \( -name "*.jpg" -o -name "*.png" \) -exec cp -r {} "${TGT_PATH}/resources" \;
+          # keep subfolders (addon.xml assets may point to resources/media/...)
+          (cd "${SRC_PATH}" && find resources \( -name "*.jpg" -o -name "*.png" \) -exec cp --parents {} "${GITHUB_WORKSPACE}/${TGT_PATH}" \;)
           # fix kodi python version
           xmlstarlet ed -L -u '/addon/requires/import[@addon="xbmc.python"]/@version' -v '${{ inputs.target_kodi_python_version }}' ${SRC_PATH}/addon.xml
           # add addon.xml
