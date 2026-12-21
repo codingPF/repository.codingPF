@@ -177,28 +177,37 @@ v1.0.1
       <screenshot>resources/screenshot1.png</screenshot>
     </assets>
   </extension>
-</addon><addon id="plugin.video.sportschauApp" name="Sportschau App" version="1.0.4" provider-name="codingPF">
+</addon><addon id="plugin.video.sportschauApp" name="Sportschau App" version="1.1.0" provider-name="codingPF">
   <requires>
     <import addon="xbmc.python" version="3.0.0"/>
-    <import addon="script.module.ckfw" version="1.0.1"/>
+    <import addon="script.module.ckfw" version="1.1.0"/>
   </requires>
   <extension point="xbmc.python.pluginsource" library="addon.py">
     <provides>video</provides>
   </extension>
   <extension point="xbmc.addon.metadata">
-    <summary lang="de_DE">News App</summary>
-    <summary lang="en_GB">News App</summary>
-    <description lang="de_DE">Inhalte aus der Sportschau</description>
-    <description lang="en_GB">News from Sportschau</description>
+    <summary lang="de_DE">Sportschau App</summary>
+    <summary lang="en_GB">Sportschau App</summary>
+    <description lang="de_DE">Videos der Sportschau</description>
+    <description lang="en_GB">Videos from Sportschau</description>
     <news>
-v1.0.0 , v1.0.1, v1.0.2, v1.0.3, v1.0.4
+v1.1.0
+- Leia: videos of articles are shown again
+- video description instead of the page text
+- video with the highest resolution
+- cache in the addon profile, cleared on the first use of a day
+- settings: cache time, button to clear the cache
+- download of videos (context menu)
+- livestreams show their start time
+- air date with time
+v1.0.0 - v1.0.4
 - build
-		</news>
+        </news>
     <platform>all</platform>
-    <language>de en</language>
+    <language>de</language>
     <license>MIT</license>
     <source>https://github.com/codingPF/plugin.video.sportschauApp</source>
-    <email>j-doo@gmx.d</email>
+    <email>j-doo@gmx.de</email>
     <assets>
       <icon>resources/icon.png</icon>
       <fanart>resources/fanart.jpg</fanart>
