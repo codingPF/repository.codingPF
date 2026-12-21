@@ -17,7 +17,7 @@ on:
         description: "Name of the branch"
         required: true        
         type: string
-        default: "master"
+        default: "main"
       target_kodi_version_name:
         description: "Name of the Kodi version (e.g. matrix)"
         required: true        

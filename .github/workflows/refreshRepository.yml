@@ -10,7 +10,7 @@ jobs:
     with:
       target_app_owner: "codingPF"
       target_app: "plugin.video.newsApp"
-      target_app_branch: "master"
+      target_app_branch: "main"
       target_kodi_version_name: "leia"
       target_kodi_python_version: "2.25.0"
       
@@ -58,7 +58,7 @@ jobs:
     with:
       target_app_owner: "codingPF"
       target_app: "plugin.video.newsApp"
-      target_app_branch: "master"
+      target_app_branch: "main"
       target_kodi_version_name: "matrix"
       target_kodi_python_version: "3.0.0"
       
@@ -118,7 +118,7 @@ jobs:
     with:
       target_app_owner: "codingPF"
       target_app: "plugin.video.newsApp"
-      target_app_branch: "master"
+      target_app_branch: "main"
       target_kodi_version_name: "nexus"
       target_kodi_python_version: "3.0.0"
       
