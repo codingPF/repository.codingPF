@@ -98,7 +98,7 @@ jobs:
           # cleanup
           mv .git ..
           rm -rf .??*
-          rm *.md
+          rm -f *.md
           # find version no
           version=$(xmlstarlet sel -t -v 'string(/addon/@version)' addon.xml)
           filename=${{ inputs.target_app }}-${version}.zip
