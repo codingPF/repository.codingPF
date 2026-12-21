@@ -130,7 +130,7 @@ jobs:
     with:
       target_app_owner: "codingPF"
       target_app: "plugin.audio.audiothekBrowser"
-      target_app_branch: "nexus"
+      target_app_branch: "main"
       target_kodi_version_name: "nexus"
       target_kodi_python_version: "3.0.0"
       
