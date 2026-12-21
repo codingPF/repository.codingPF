@@ -56,8 +56,9 @@ jobs:
       # setup VM
       - name: Install dependencies
         run: |
-          sudo apt-get update
-          sudo apt-get install libxml2-utils xmlstarlet zip
+          # a broken third-party source on the runner (e.g. packages.microsoft.com 403) must not stop the build
+          sudo apt-get update || echo "apt-get update reported errors, continuing"
+          sudo apt-get install -y libxml2-utils xmlstarlet zip
 
       # create release artefacts
       - name: Create Release Artefacts
@@ -111,7 +112,7 @@ jobs:
         working-directory: ${{ inputs.target_app }}
       # commit into self (target kodi repository)
       - name: Commit & Push changes
-        uses: stefanzweifel/git-auto-commit-action@v5
+        uses: stefanzweifel/git-auto-commit-action@v7
         with:
           repository: ${{ github.event.repository.name }}
           branch: main
